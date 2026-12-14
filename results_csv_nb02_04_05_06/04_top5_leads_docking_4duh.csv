@@ -1,0 +1,8 @@
+Rank,Compound_ID,Docking_dG_kcal,Binding_Strength_neg_dG,ddG_vs_Novobiocin,ddG_vs_Native_RLI,Ligand_Efficiency,AI_Consensus_Score,Max_Tanimoto,QED,ClinTox_Safe_Prob,Mito_Safe_Prob,Synth_Ease_Norm,SA_Score
+CTRL 1,Native Co-crystallized Inhibitor (RLI),-8.6,8.6,-1.37,0.0,,,,,,,,
+CTRL 2,Novobiocin (Clinical GyrB Antibiotic),-7.23,7.23,0.0,1.37,0.157,,,,,,,
+#1,CHEMBL274226,-8.802,8.802,-1.572,-0.202,0.383,0.66,0.22,0.79,0.87,0.95,0.73,3.42
+#2,CHEMBL416178,-8.568,8.568,-1.338,0.032,0.32,0.78,0.18,0.39,0.88,0.93,0.57,4.83
+#3,CHEMBL280360,-8.184,8.184,-0.954,0.416,0.31,0.71,0.19,0.51,0.82,0.92,0.63,4.29
+#4,CHEMBL303958,-7.775,7.775,-0.545,0.825,0.432,0.64,0.22,0.79,0.92,0.82,0.8,2.78
+#5,CHEMBL19984,-8.017,8.017,-0.787,0.583,0.31,0.74,0.17,0.52,0.82,0.89,0.6,4.59

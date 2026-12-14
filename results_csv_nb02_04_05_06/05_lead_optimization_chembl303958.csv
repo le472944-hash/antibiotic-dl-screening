@@ -1,0 +1,6 @@
+Variant,Substituent,Formula,IUPAC_Name,QED,ESOL_LogS,P_AMES,AMES_Reduction_pct,P_hERG,Docking_dG_4DUH_kcal,dG_Change_vs_Parent,Ligand_Efficiency,Canonical_SMILES
+Parent: CHEMBL303958,-N=O (Gốc),C11H17N5O2,"6-(cyclohexylmethoxy)-5-nitrosopyrimidine-2,4-diamine",0.79,-2.639,0.56,0.0,0.477,-7.78,0.0,0.432,Nc1nc(N)c(N=O)c(OCC2CCCCC2)n1
+Analog 4a (-CN),-CN (Cyano),C12H17N5O,"2,4-diamino-6-(cyclohexylmethoxy)pyrimidine-5-carbonitrile",0.836,-2.349,0.288,48.6,0.497,-8.05,-0.27,0.447,N#Cc1c(N)nc(N)nc1OCC1CCCCC1
+Analog 4b (-CF3),-CF3 (Trifluoromethyl),C12H17F3N4O,"6-(cyclohexylmethoxy)-5-(trifluoromethyl)pyrimidine-2,4-diamine",0.893,-3.314,0.28,50.0,0.465,-8.85,-1.07,0.442,Nc1nc(N)c(C(F)(F)F)c(OCC2CCCCC2)n1
+Analog 4c (-CONH2),-CONH2 (Carboxamide),C12H19N5O2,"2,4-diamino-6-(cyclohexylmethoxy)pyrimidine-5-carboxamide",0.734,-1.895,0.32,42.9,0.381,-8.01,-0.23,0.421,NC(=O)c1c(N)nc(N)nc1OCC1CCCCC1
+Analog 4d (-F),-F (Fluoro),C11H17FN4O,"6-(cyclohexylmethoxy)-5-fluoropyrimidine-2,4-diamine",0.84,-2.489,0.28,50.0,0.441,-7.82,-0.04,0.46,Nc1nc(N)c(F)c(OCC2CCCCC2)n1

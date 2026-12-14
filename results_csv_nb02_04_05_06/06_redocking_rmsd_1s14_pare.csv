@@ -1,0 +1,6 @@
+Mode,Vina_dG_kcal,Heavy_Atom_RMSD_A,Threshold,Status,Notes
+Mode 1 (Tối ưu nhất),-7.795,0.628,< 2.00 A,"ĐẠT CHUẨN (< 2,0 Å)",Khớp chặt cấu dạng tinh thể Bellon et al. (2004)
+Mode 2,-7.26,1.938,< 2.00 A,"ĐẠT CHUẨN (< 2,0 Å)",Vẫn giữ đúng định hướng túi ATP của ParE
+Mode 3,-7.072,6.022,< 2.00 A,"Lệch (≥ 2,0 Å)",Tư thế phụ năng lượng cao hơn
+Mode 4,-6.892,3.548,< 2.00 A,"Lệch (≥ 2,0 Å)",Tư thế phụ năng lượng cao hơn
+Mode 5,-6.663,2.145,< 2.00 A,"Lệch (≥ 2,0 Å)",Tư thế phụ năng lượng cao hơn

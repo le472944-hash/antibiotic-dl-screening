@@ -1,0 +1,6 @@
+Pose_Mode,Vina_dG_kcal,Heavy_Atom_RMSD_A,Threshold,Validation_Status,Method
+Mode 1 (Năng lượng thấp nhất),-8.597,7.902,< 2.00 A,"Lệch tư thế (≥ 2,0 Å)",Element-Matched Heavy-Atom RMSD
+Mode 2,-8.534,6.866,< 2.00 A,"Lệch tư thế (≥ 2,0 Å)",Element-Matched Heavy-Atom RMSD
+Mode 3,-8.507,5.927,< 2.00 A,"Lệch tư thế (≥ 2,0 Å)",Element-Matched Heavy-Atom RMSD
+Mode 4 (RMSD thấp nhất),-8.457,3.992,< 2.00 A,"Lệch tư thế (≥ 2,0 Å)",Element-Matched Heavy-Atom RMSD
+Mode 5,-7.642,6.104,< 2.00 A,"Lệch tư thế (≥ 2,0 Å)",Element-Matched Heavy-Atom RMSD

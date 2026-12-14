@@ -1,0 +1,7 @@
+Metric,RF_Point,RF_CI95_Low,RF_CI95_High,DMPNN_Point,DMPNN_CI95_Low,DMPNN_CI95_High,Diff_RF_minus_DMPNN,Paired_Bootstrap_p,DeLong_p,Significance_alpha_0.05
+ROC-AUC,0.8791,0.81,0.9391,0.8638,0.7858,0.926,0.0153,0.294,0.2926,"Tương đương thống kê (p ≥ 0,05)"
+PR-AUC,0.9438,0.9074,0.975,0.9285,0.8773,0.9694,0.0153,0.17,,"Tương đương thống kê (p ≥ 0,05)"
+MCC,0.6743,0.5556,0.785,0.5647,0.4273,0.7085,0.1096,0.058,,"Tương đương thống kê (p ≥ 0,05)"
+Balanced Acc,0.8565,0.7923,0.9099,0.7883,0.7188,0.8612,0.0682,0.014,,"RF cao hơn có ý nghĩa (p < 0,05)"
+Sensitivity,0.872,0.808,0.928,0.872,0.808,0.928,0.0,1.0,,"Tương đương tuyệt đối (p = 1,000)"
+Specificity,0.8409,0.7273,0.9318,0.7045,0.5682,0.8409,0.1364,0.002,,"RF cao hơn có ý nghĩa (p < 0,05)"

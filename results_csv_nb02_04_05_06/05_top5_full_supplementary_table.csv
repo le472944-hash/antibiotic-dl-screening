@@ -1,0 +1,6 @@
+Final_Rank,Compound_ID,MW_Da,LogP,TPSA_A2,ESOL_LogS,Solubility_Class,SA_Score,P_AMES_Mutagenicity,AMES_Safe_Prob,P_hERG_Cardiotox,Docking_dG_4DUH_kcal,Canonical_SMILES
+1,CHEMBL274226,317.385,2.406,86.63,-3.253,Tan tốt (Soluble),3.42,0.256,0.744,0.626,-8.802,O=C(O)c1ccc(C[C@H]2CC[C@H]3CN[C@H](C(=O)O)C[C@H]3C2)cc1
+2,CHEMBL416178,379.285,-2.15,203.14,-0.82,Rất tan (Very Soluble),4.83,0.476,0.524,0.344,-8.568,Nc1ncnc2c1ncn2[C@@H]1OC2=C[C@@](C(=O)O)(C(O)C(=O)O)O[C@H]2[C@H]1O
+3,CHEMBL280360,365.302,-1.246,182.91,-1.312,Rất tan (Very Soluble),4.29,0.468,0.532,0.439,-8.184,Nc1ncnc2c1ncn2[C@@H]1O[C@@H]2C[C@](CC(=O)O)(C(=O)O)O[C@H]2[C@H]1O
+4,CHEMBL303958,251.29,1.998,116.48,-2.639,Tan tốt (Soluble),2.78,0.56,0.44,0.477,-7.775,Nc1nc(N)c(N=O)c(OCC2CCCCC2)n1
+5,CHEMBL19984,363.286,-1.121,182.91,-1.378,Rất tan (Very Soluble),4.59,0.508,0.492,0.38,-8.017,Nc1ncnc2c1ncn2[C@@H]1OC2=C[C@](CC(=O)O)(C(=O)O)O[C@H]2[C@H]1O

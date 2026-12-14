@@ -1,0 +1,4 @@
+System,Production_ns,Charge_Method,Prot_Ca_RMSD_Mean_A,Prot_Ca_RMSD_Std_A,Lig_Heavy_RMSD_Mean_A,Lig_Heavy_RMSD_Std_A,Prot_Rg_Mean_A,Mean_Polar_Contacts_3.5A,E_elec_kcal,Core5_ATP_Occupancy_Mean_pct
+Analog 4b (-CF3) — GyrB 4DUH,2.0,MMFF94,1.188,0.076,1.331,0.219,16.104,28.69,-82.22,99.4
+Novobiocin (CTRL) — GyrB 4DUH,2.0,MMFF94,1.459,0.086,3.513,0.464,16.207,46.2,-64.39,96.58
+#1 CHEMBL274226 — GyrB 4DUH,2.0,MMFF94,1.739,0.086,4.732,0.333,16.13,16.12,-32.55,73.4

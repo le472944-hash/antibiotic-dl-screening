@@ -1,0 +1,4 @@
+Model,External_N,Active_Rate_pct,Ext_ROC_AUC,Ext_PR_AUC,EF_1pct,EF_5pct,EF_10pct,Pct_Max_Theoretical_EF1
+Random Forest (ECFP4 + RDKit),241,74.27,0.6617,0.8608,1.35,1.24,1.24,100.0
+D-MPNN Ensemble (5x + RDKit),241,74.27,0.6659,0.8588,1.35,1.14,1.24,100.0
+"Consensus (0,5 RF + 0,5 D-MPNN)",241,74.27,0.6603,0.8618,1.35,1.24,1.24,100.0

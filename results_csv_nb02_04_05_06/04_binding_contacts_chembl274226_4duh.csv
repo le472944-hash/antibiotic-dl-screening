@@ -1,0 +1,13 @@
+No,Residue,Min_Distance_A,Interaction_Type,Conservation_Role,Biochemical_Significance
+1,GLY77,2.8,Phân cực / H-bond tiềm năng,Cốt lõi bảo thủ,Vòng glycine bảo thủ cố định đầu phân cực trong hốc ATP
+2,THR165,2.95,Phân cực / H-bond tiềm năng,Cốt lõi bảo thủ,Tham gia mạng lưới liên kết hydro ổn định phối tử ức chế
+3,ASN46,3.01,Kỵ nước / Van der Waals,Cận tâm xúc tác,Bao bọc thành túi gắn kết gần vị trí phối trí Mg²⁺
+4,ASP73,3.09,Phân cực / H-bond tiềm năng,Cốt lõi bảo thủ,Vị trí bảo thủ then chốt neo giữ vòng adenine của ATP & thuốc GyrB
+5,ARG76,3.11,Phân cực / H-bond tiềm năng,Cốt lõi bảo thủ,Tương tác tĩnh điện/cation-π đặc trưng của nhóm ức chế GyrB
+6,GLU50,3.2,Phân cực / H-bond tiềm năng,Cốt lõi bảo thủ,Cặp muối bảo thủ ổn định cấu dạng vùng hoạt động enzyme
+7,ALA100,3.3,Kỵ nước / Van der Waals,Hốc kỵ nước,Ổn định khung vòng thơm của CHEMBL274226
+8,ILE94,3.31,Kỵ nước / Van der Waals,Hốc kỵ nước,Lót mặt bên hốc kỵ nước túi ATP
+9,PHE104,3.33,Kỵ nước / Van der Waals,Hốc kỵ nước,Tương tác xếp chồng kỵ nước giữ định hướng khung phân tử
+10,GLY119,3.34,Kỵ nước / Van der Waals,Vành túi ATP,Cố định định hướng không gian tại vùng cổ túi xúc tác
+11,LYS103,3.34,Kỵ nước / Van der Waals,Vành túi ATP,Tương tác cận bề mặt lối vào túi gắn kết
+12,PRO79,3.38,Kỵ nước / Van der Waals,Hốc kỵ nước,Khóa chặt mặt bên đối diện vùng ASP73–ARG76
