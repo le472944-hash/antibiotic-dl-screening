@@ -59,7 +59,7 @@ This repository presents a **6-stage, fully reproducible *in silico* antibacteri
 * **Molecular Formula:** $\text{C}_{12}\text{H}_{17}\text{F}_3\text{N}_4\text{O}$
 * **Canonical SMILES:** `Nc1nc(N)c(C(F)(F)F)c(OCC2CCCCC2)n1`
 
-![Dual-Target Docking GyrB 4DUH vs ParE 1S14](results/figures/06_dual_target_gyrb_pare.png)
+![Dual-Target Docking GyrB 4DUH vs ParE 1S14](figures/06_dual_target_gyrb_pare.png)
 
 ### 2. All-Atom OpenMM GPU Molecular Dynamics on *E. coli* GyrB (`PDB: 4DUH`, PBC-Unwrapped)
 
@@ -71,7 +71,7 @@ This repository presents a **6-stage, fully reproducible *in silico* antibacteri
 
 *(Core-5 ATP-pocket residues: `ASN46`, `GLU50`, `ASP73`, `GLY77`, `THR165`; occupancy measured at heavy-atom distance $\le 4.0\text{ Å}$ across 1,000 production frames.)*
 
-![OpenMM GPU Molecular Dynamics Analysis](results/figures/06_openmm_md_analysis_all3.png)
+![OpenMM GPU Molecular Dynamics Analysis](figures/06_openmm_md_analysis_all3.png)
 
 ---
 
